@@ -39,23 +39,39 @@ The main objective is to analyse India's workforce using the PLFS dataset and ex
 
 ## 03 | Dataset Information
 
-<details>
-<summary><b>Dataset overview</b></summary>
+The project uses the Periodic Labour Force Survey (PLFS) 2025 dataset.
 
 | Dataset Attribute | Details |
 |:---|:---|
 | Dataset Name | PLFS 2025 |
 | Data Source | Periodic Labour Force Survey |
-| Coverage | India |
+| Geographical Coverage | India |
 | Total Records | 1,148,634 |
 | Total Columns | 153 |
 | File Format | CSV |
 | Data Structure | Categorical and Numerical |
-| Analysis Environment | Python / Jupyter Notebook |
+| File Size | Approximately 390 MB |
+| Storage | Google Drive |
 
-</details>
+### Raw Dataset Access
 
-*Dataset dimensions and variable descriptions will be validated against the relevant survey documentation and data dictionary.*
+The original raw dataset is hosted on Google Drive due to its large file size.
+
+<div align="center">
+
+[![Google Drive](https://drive.google.com/drive/folders/1SRZxEQnxWXRt4sdvubQpHWIuXf6wCRjN?usp=drive_link)
+
+</div>
+
+| Dataset Details | Information |
+|:---|:---|
+| Original File | PLFS 2025 CSV |
+| File Size | Approximately 390 MB |
+| Records | 1,148,634 |
+| Variables | 153 |
+| Access | External Google Drive Link |
+
+*The original dataset is maintained separately from the GitHub repository to keep the repository lightweight. Access is subject to the dataset's applicable sharing and usage conditions.*
 
 ## 04 | Tools & Technologies
 
