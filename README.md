@@ -59,7 +59,7 @@ The original raw dataset is hosted on Google Drive due to its large file size.
 
 <div align="center">
 
-[![Google Drive](https://drive.google.com/drive/folders/1SRZxEQnxWXRt4sdvubQpHWIuXf6wCRjN?usp=drive_link)
+[![Google Drive] (https://drive.google.com/drive/folders/1SRZxEQnxWXRt4sdvubQpHWIuXf6wCRjN?usp=drive_link)
 
 </div>
 
