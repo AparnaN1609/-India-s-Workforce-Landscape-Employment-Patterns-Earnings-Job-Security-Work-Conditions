@@ -258,6 +258,6 @@ The analysis is expected to provide a better understanding of India's labour mar
 
 *From raw data to meaningful insights.*
 
-**Current Stage: Data Cleaning & Preprocessing**
+**Current Stage: EDA**
 
 </div>
