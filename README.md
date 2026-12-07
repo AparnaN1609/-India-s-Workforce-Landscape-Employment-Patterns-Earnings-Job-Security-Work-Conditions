@@ -91,7 +91,7 @@ The project is divided into six major phases. The current focus is data cleaning
 | Phase | Project Activity | Current Status |
 |:---:|:---|:---:|
 | 01 | Data Loading & Initial Inspection | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| 02 | Data Cleaning & Preprocessing | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-C6A15B?style=flat-square) |
+| 02 | Data Cleaning & Preprocessing | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
 | 03 | Exploratory Data Analysis (EDA) | ![Upcoming](https://img.shields.io/badge/UPCOMING-64748B?style=flat-square) |
 | 04 | Comparative Analysis | ![Upcoming](https://img.shields.io/badge/UPCOMING-64748B?style=flat-square) |
 | 05 | Data Visualization | ![Upcoming](https://img.shields.io/badge/UPCOMING-64748B?style=flat-square) |
