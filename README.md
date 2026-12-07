@@ -108,7 +108,6 @@ The project is divided into six major phases. The current focus is data cleaning
 
 ### Phase 02 — Data Cleaning & Preprocessing
 
-<sub>Current working phase</sub>
 
 - Identify missing and null values.
 - Examine duplicate records.
@@ -121,6 +120,8 @@ The project is divided into six major phases. The current focus is data cleaning
 - Prepare the dataset for further analysis.
 
 ### Phase 03 — Exploratory Data Analysis (EDA)
+
+<sub>Current working phase</sub>
 
 - Demographic distribution of the workforce.
 - Employment status and workforce participation.
