@@ -73,6 +73,26 @@ The original raw dataset is hosted on Google Drive due to its large file size.
 
 *The original dataset is maintained separately from the GitHub repository to keep the repository lightweight. Access is subject to the dataset's applicable sharing and usage conditions.*
 
+
+### Cleaned Dataset Access
+
+The cleaned PLFS 2025 dataset used for the analysis is available separately on Google Drive because of its large file size.
+
+| Dataset Detail | Information |
+|---|---|
+| File Name | PLFS_2025_Cleaned.csv |
+| Format | CSV |
+| File Size | Approximately 249 MB |
+| Storage | Google Drive |
+
+**Download Cleaned Dataset:**
+
+[Click here to access the cleaned dataset](https://docs.google.com/spreadsheets/d/1WvxdXo6ZpH8VxcM42EEaNn47kpjo1mj8/edit?usp=drive_link&ouid=115713358280667417448&rtpof=true&sd=true)
+
+The cleaned dataset was prepared through data cleaning and preprocessing for the exploratory data analysis presented in this project.
+  
+
+
 ## 04 | Tools & Technologies
 
 | Tool / Library | Application |
