@@ -10,9 +10,7 @@
 
 **An Exploratory Data Analysis of India's Workforce Using PLFS 2025**
 
-![Status](https://img.shields.io/badge/PROJECT_STATUS-IN_PROGRESS-C6A15B?style=flat-square)
-![Analysis](https://img.shields.io/badge/CURRENT_STAGE-EDA_&_FINDINGS-315B70?style=flat-square)
-
+![Project Status](https://img.shields.io/badge/PROJECT_STATUS-COMPLETED-315B70?style=flat-square)
 
 </div>
 
@@ -109,16 +107,16 @@ The cleaned dataset was prepared through data cleaning and preprocessing for the
 
 ## 05 | Project Workflow
 
-The project is divided into six major phases. The current focus is data cleaning and preprocessing.
+The project is divided into six major phases. The project was completed through the following six phases:
 
-| Phase | Project Activity | Current Status |
+| Phase | Project Activity | Status |
 |:---:|:---|:---:|
 | 01 | Data Loading & Initial Inspection | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
 | 02 | Data Cleaning & Preprocessing | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| 03 | Exploratory Data Analysis (EDA) | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-C6A15B?style=flat-square) |
-| 04 | Comparative Analysis | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-C6A15B?style=flat-square) |
-| 05 | Data Visualization | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-C6A15B?style=flat-square) |
-| 06 | Findings, Interpretation & Reporting | ![Upcoming](https://img.shields.io/badge/UPCOMING-64748B?style=flat-square) |
+| 03 | Exploratory Data Analysis (EDA) | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
+| 04 | Comparative Analysis | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
+| 05 | Data Visualization | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
+| 06 | Findings, Interpretation & Reporting | ![Completed](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
 
 ### Phase 01 — Data Loading & Initial Inspection
 
@@ -169,8 +167,6 @@ The project is divided into six major phases. The current focus is data cleaning
 - Stacked bar charts for categorical comparisons.
 - Heatmaps for identifying patterns and relationships.
 
-<sub>Current working phase</sub>
-
 ### Phase 06 — Findings & Interpretation
 
 - Identify and interpret key workforce patterns.
@@ -182,92 +178,86 @@ The project is divided into six major phases. The current focus is data cleaning
 
 ## 06 | Current Progress
 
-| Project Component | Progress |
-|:---|:---:|
-| Dataset Selection | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Dataset Loading & Initial Inspection | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Data Cleaning & Preprocessing | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Missing Value Analysis | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Duplicate & Inconsistency Checks | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Variable Selection & Data Transformation | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Cleaned Dataset Preparation | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Exploratory Data Analysis | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Statistical Summaries & Comparative Analysis | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Data Visualization | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Key Insights & Interpretation | ![Done](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Conclusion & Recommendations | ![In Progress](https://img.shields.io/badge/COMPLETED-315B70?style=flat-square) |
-| Project Documentation | ![In Progress](https://img.shields.io/badge/INPROGRESS-315B70?style=flat-square) |
+All phases of the project have been successfully completed, covering data preparation, exploratory analysis, comparative analysis, visualization, interpretation of findings, and final recommendations.
 
-*Progress will be updated as each stage is completed.*
+The completed analysis provides an exploratory understanding of India's workforce landscape using PLFS 2025 data.
+
 
 ## 07 | Repository Structure
 
 ```text
-PLFS_2025_Capstone/
+India-s-Workforce-Landscape/
 │
-├── 01_Raw_Data/
-│   └── CPERV1.csv
+├── 01_Raw_Data/CPERV1.csv
 │
-├── 02_Cleaned_Data/
-│   └── PLFS_2025_Cleaned.csv
+├── 02_Cleaned_Data/PLFS_2025_Cleaned.csv
 │
 ├── 03_Analysis/
 │   └── India's Workforce Landscape Using PLFS 2025- An Exploratory Data Analysis.ipynb
 │
-├── 04_Visualizations/India's Workforce Landscape Using PLFS 2025- An Exploratory Data Analysis.ipynb, Screenshots
+├── 04_Visualizations/Screenshot(new plot)
 │
 ├── 05_Documentation/
+│   └── Project_Documentation.pdf
 │
-├── 06_Report/
+├── 06_Presentation/
+│   └── Project_Presentation.pptx
 │
 └── README.md
 ```
 
-| Folder / File | Purpose |
-|:---|:---|
-| `01_Raw_Data` | Original PLFS dataset |
-| `02_Documentation` | Dataset details and data dictionary |
-| `03_Cleaned_Data` | Processed dataset |
-| `04_Analysis` | Analysis-related files |
-| `05_Visualizations` | Charts and graphs |
-| `06_Report` | Final project report |
-| `India's Workforce Landscape Using PLFS 2025- An Exploratory Data Analysis.ipynb` | Main Python notebook |
+## 08 | Key Insights, Conclusion & Recommendations
 
-## 08 | Expected Outcomes
+The analysis of PLFS 2025 data provides an exploratory understanding of India's workforce landscape.
 
-The project aims to generate meaningful insights into:
+The project examines key dimensions of the labour market, including:
 
-- Workforce distribution across demographic groups.
-- Employment patterns across states and rural–urban regions.
-- Gender and educational differences in earnings.
-- Occupational and industrial distribution.
+- Employment patterns and workforce distribution.
+- Demographic characteristics of workers.
+- Earnings and income differences across population groups.
 - Working hours and employment conditions.
+- Occupational and industrial distribution.
 - Job security and social security coverage.
+- Workforce differences across gender, age, education levels, states and rural–urban areas.
 
-The analysis is expected to provide a better understanding of India's labour market through statistical exploration and data visualization.
+### Conclusion
+
+The project demonstrates how Python-based data analysis can be used to explore large-scale workforce data, identify patterns, examine group-level differences and derive meaningful insights.
+
+### Recommendations
+
+The findings highlight the importance of understanding employment opportunities, income differences, working conditions and social security coverage to support informed discussions on workforce development and inclusive growth.
+
 
 ## 09 | Project Details
 
-| Attribute | Information |
+| Attribute | Details |
 |:---|:---|
+| Project Title | India's Workforce Landscape |
 | Project Type | Final Capstone Project |
 | Course | AI-Driven Data Analytics |
 | Domain | Labour Economics & Workforce Analytics |
 | Dataset | PLFS 2025 |
 | Programming Language | Python |
-| Project Approach | Exploratory Data Analysis |
+| Development Environment | Jupyter Notebook |
+| Analysis Approach | Exploratory Data Analysis (EDA) |
+| Project Status | Completed |
+---
 
 ---
 
 <div align="center">
 
-![Explore](https://img.shields.io/badge/EXPLORING_DATA-123B46?style=for-the-badge)
-![Insights](https://img.shields.io/badge/BUILDING_INSIGHTS-C6A15B?style=for-the-badge)
+![Project Completed](https://img.shields.io/badge/PROJECT-COMPLETED-315B70?style=for-the-badge)
 
 **Understanding India's Workforce Through Data**
 
 *From raw data to meaningful insights.*
 
-**Current Stage: EDA**
+### Project By
+
+**Aparna N.**
+
+*Aspiring Data Analyst*
 
 </div>
